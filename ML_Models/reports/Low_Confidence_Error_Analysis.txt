@@ -1,0 +1,14 @@
+LOW-CONFIDENCE TEST-SAMPLE DESCRIPTIVE ANALYSIS
+
+Saved sample size: 100
+Mean review length: 138.20 words
+Median review length: 86.00 words
+Short reviews (20 words or fewer): 3
+Reviews containing mixed/contradictory markers (but, however, although, yet, while, except): 78
+Reviews containing weak or tentative language (okay, average, maybe, possibly, not sure, not bad): 27
+
+Interpretation:
+- This report describes only the already saved low-confidence test sample.
+- It does not establish causation and does not use the test set for retraining.
+- Low-confidence cases may contain mixed or weak sentiment language.
+- Counts above indicate that these patterns are present, not that they caused uncertainty.

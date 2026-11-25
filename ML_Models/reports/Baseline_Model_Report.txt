@@ -1,0 +1,110 @@
+BASELINE MODEL REPORT
+=====================
+
+What was done
+- Reused the completed leakage-safe train/validation/test split.
+- Used only review_body as text and label as target.
+- Never opened or transformed the test set.
+- Applied only basic text cleaning: HTML decoding, lowercase, control-character removal, and whitespace normalization.
+- Preserved meaningful words and did not remove negation terms or perform stemming/lemmatization.
+
+Hardware and memory safety
+- Available RAM: 7.41 GB.
+- A full 11.387M-row training TF-IDF matrix was not created because sparse 100K-feature storage and validation/model working memory were not safe within available RAM.
+- Used a 1M-row deterministic stratified reservoir subset of the training split: 306,655 negative and 693,345 positive.
+- TF-IDF was fit only on this training-only subset.
+- Validation was transformed and predicted in 100,000-row chunks; no validation matrix was fit.
+- Sparse matrices and float32 TF-IDF values were used; no dense conversion was performed.
+
+TF-IDF configuration
+- ngram_range=(1, 2)
+- min_df=5
+- max_df=0.95
+- max_features=100000
+- sublinear_tf=True
+- Actual learned vocabulary size: 100000
+
+Validation results
+Logistic Regression
+- Accuracy: 0.9072
+- Macro precision: 0.8847
+- Macro recall: 0.9053
+- Macro F1: 0.8937
+- Weighted F1: 0.9084
+- Negative precision/recall/F1: 0.8155/0.9004/0.8558
+- Positive precision/recall/F1: 0.9540/0.9102/0.9316
+- Training time: 27.05 seconds
+- Validation prediction time: 190.45 seconds
+- Confusion matrix [[TN, FP], [FN, TP]]: [[394570, 43667], [89293, 905029]]
+- Classification report:
+              precision    recall  f1-score   support
+
+    Negative     0.8155    0.9004    0.8558    438237
+    Positive     0.9540    0.9102    0.9316    994322
+
+    accuracy                         0.9072   1432559
+   macro avg     0.8847    0.9053    0.8937   1432559
+weighted avg     0.9116    0.9072    0.9084   1432559
+
+
+Linear SVM
+- Accuracy: 0.9040
+- Macro precision: 0.8816
+- Macro recall: 0.8996
+- Macro F1: 0.8896
+- Weighted F1: 0.9051
+- Negative precision/recall/F1: 0.8144/0.8885/0.8498
+- Positive precision/recall/F1: 0.9488/0.9108/0.9294
+- Training time: 82.85 seconds
+- Validation prediction time: 201.34 seconds
+- Confusion matrix [[TN, FP], [FN, TP]]: [[389364, 48873], [88713, 905609]]
+- Classification report:
+              precision    recall  f1-score   support
+
+    Negative     0.8144    0.8885    0.8498    438237
+    Positive     0.9488    0.9108    0.9294    994322
+
+    accuracy                         0.9040   1432559
+   macro avg     0.8816    0.8996    0.8896   1432559
+weighted avg     0.9077    0.9040    0.9051   1432559
+
+
+Naive Bayes
+- Accuracy: 0.8879
+- Macro precision: 0.8814
+- Macro recall: 0.8487
+- Macro F1: 0.8624
+- Weighted F1: 0.8854
+- Negative precision/recall/F1: 0.8677/0.7475/0.8032
+- Positive precision/recall/F1: 0.8951/0.9498/0.9216
+- Training time: 5.37 seconds
+- Validation prediction time: 201.88 seconds
+- Confusion matrix [[TN, FP], [FN, TP]]: [[327601, 110636], [49932, 944390]]
+- Classification report:
+              precision    recall  f1-score   support
+
+    Negative     0.8677    0.7475    0.8032    438237
+    Positive     0.8951    0.9498    0.9216    994322
+
+    accuracy                         0.8879   1432559
+   macro avg     0.8814    0.8487    0.8624   1432559
+weighted avg     0.8868    0.8879    0.8854   1432559
+
+
+
+Best baseline
+- Best model: Logistic Regression
+- Selection metric: F1_Macro
+- F1_Macro: 0.8937
+- Accuracy: 0.9072
+
+Limitations
+- The classical baselines used a 1M-row subset of the 11.387M-row training split due to RAM limits.
+- Results describe this hardware-safe subset and should not be considered a full-training-set result.
+- Validation was used only for baseline comparison.
+- The test set remains untouched for the next stage.
+
+Next step
+- If a larger-memory environment is available, retrain on the full training split and compare.
+- After baseline comparison and justified tuning, evaluate the selected model once on test data.
+- Do not run BERT/DistilBERT until the classical baseline stage and test protocol are complete.

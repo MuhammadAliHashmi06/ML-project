@@ -1,0 +1,31 @@
+CONFIDENCE CALIBRATION REPORT
+
+Calibration means adjusting a classifier's output probabilities so that
+a stated probability better matches observed outcome frequency.
+A high probability is not automatically a probability of correctness;
+confidence means the maximum class probability, while correctness is a
+separate, class-conditioned measure.
+
+Data handling:
+- Calibration used validation.parquet only.
+- The test set was not read or used.
+- The existing Logistic Regression model was not retrained.
+- Existing TF-IDF vectorizer was not refitted.
+- Calibration subset: 100,000 stratified validation rows.
+- Calibration class distribution: Negative=30,591, Positive=69,409.
+- Disjoint heldout evaluation subset: 300,000 rows.
+- Random seed: 42.
+
+Raw Logistic Regression:
+- Brier score: 0.06353789
+- Log loss: 0.21845844
+
+Calibrated Logistic Regression:
+- Method: Platt sigmoid using the logit of the positive probability.
+- Brier score: 0.06291700
+- Log loss: 0.21621765
+- Meaningful improvement: YES
+
+Decision:
+- Future application should use calibrated probabilities.
+- No existing final-test artifact was overwritten.

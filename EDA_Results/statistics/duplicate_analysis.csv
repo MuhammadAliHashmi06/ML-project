@@ -1,0 +1,9 @@
+Metric,Value
+Chunk-local duplicate records,0
+Chunk-local duplicate review text,545667
+Chunk-local duplicate record %,0.0
+Chunk-local duplicate text %,3.8297
+Globally duplicated review-text rows beyond first,1475007
+Globally duplicated unique review texts,446507
+Global duplicate review-text row %,10.3525
+Global duplicate method,SHA-256 hashes of exact UTF-8 review_body values; missing values excluded

@@ -1,0 +1,57 @@
+LOGISTIC REGRESSION CONTROLLED TUNING REPORT
+=============================================
+
+Protocol and reproducibility
+- Reused the existing leakage-safe train/validation split; no split was rerun.
+- Recreated the baseline's deterministic, label-stratified 1,000,000-row training subset.
+- Random seed: 42.
+- Training subset class counts: negative=306,655, positive=693,345.
+- Full training split class counts observed during sampling: negative=3,492,168, positive=7,895,767.
+- Validation rows evaluated for every configuration: 1,432,559.
+- Test set used: NO. Test data was not opened, transformed, predicted, or evaluated.
+- The original train/validation/test data files were read-only inputs; no source data was written.
+
+TF-IDF configuration (reused saved vectorizer)
+- analyzer=word; ngram_range=(1, 2); min_df=5; max_df=0.95; max_features=100000; sublinear_tf=True; dtype=float32
+- Actual features: 100,000.
+- Training features were generated as sparse matrices; validation was transformed in chunks.
+- No dense TF-IDF conversion was performed.
+
+Configurations tested
+- Baseline-weighted C sweep: C=0.5, 1.0, and 2.0 with class_weight=balanced.
+- Isolated class-weight comparison: C=1.0 with class_weight=None.
+- All configurations used solver=lbfgs, max_iter=300, and the same training subset/vectorizer.
+
+Validation results (sorted by Macro F1 descending)
+- Prediction time is the cumulative classifier predict() time across validation chunks; shared text cleaning and TF-IDF transformation are excluded.
+  C class_weight Accuracy Precision_Macro Recall_Macro F1_Macro Precision_Weighted Recall_Weighted F1_Weighted Training_Time Prediction_Time
+1.0         None 0.916266        0.908355     0.891791 0.899423           0.915492        0.916266    0.915400     14.638539        0.222954
+2.0     balanced 0.907528        0.885152     0.905476 0.894041           0.911848        0.907528    0.908716     11.676754        0.219125
+1.0     balanced 0.905394        0.882556     0.903758 0.891749           0.910097        0.905394    0.906668     15.726565        0.221857
+0.5     balanced 0.904024        0.880854     0.902863 0.890322           0.909071        0.904024    0.905370     19.468597        0.225624
+
+Model selection
+- Selected configuration: C=1.0, class_weight=None.
+- Primary selection metric: validation Macro F1.
+- Maximum validation Macro F1: 0.899423.
+- Selected validation Accuracy: 0.916266.
+- Selected validation Macro F1: 0.899423.
+- Selected validation Weighted F1: 0.915400.
+- The selected configuration had the highest validation Macro F1.
+- Selected model training time: 14.64 seconds.
+- Selected model validation prediction time: 0.22 seconds.
+
+Comparison against original baseline Logistic Regression
+- Original baseline: Accuracy=0.907187, Macro F1=0.893689, Weighted F1=0.908394.
+- Tuned selected model: Accuracy=0.916266, Macro F1=0.899423, Weighted F1=0.915400.
+- Accuracy change: +0.009079.
+- Macro F1 change: +0.005734.
+- Tuning improved the baseline Macro F1.
+
+Saved outputs
+- Results: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\logistic_regression_tuning_results.csv
+- Selected model: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\saved_models\best_logistic_regression.pkl
+- Selected-model metadata: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\saved_models\best_model_metadata.csv
+
+Experiment started: 2026-11-25T20:45:07.268293
+Report generated: 2026-11-25T20:58:46.595298

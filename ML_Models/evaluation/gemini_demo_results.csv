@@ -1,0 +1,72 @@
+question,answer,model,status
+What aspect needs the most improvement?,"Based on the supplied structured summary, **Customer Service** needs the most improvement. 
+
+### Findings
+* **Customer Service** has the highest negative sentiment percentage among all aspects at **56.89%** (1,759 negative mentions out of 3,092 total mentions).
+* It also has the lowest positive sentiment percentage at **29.20%** (903 positive mentions).
+
+### Evidence
+* Total Mentions: 3,092
+* Positive Mentions: 903 (29.20%)
+* Negative Mentions: 1,759 (56.89%)
+* Uncertain Mentions: 430
+
+### Caveats & Scope
+* These conclusions describe the analyzed demonstration scope (specifically, a reproducible stratified reservoir sample of 50,000 training reviews processed by a rule-based aspect pipeline and TF-IDF/Logistic Regression sentiment pipeline), not every Amazon review. 
+* Aspect extraction relies on a controlled vocabulary and rule-based methods, and no aspect-level ground truth or accuracy is available.",gemini-3.5-flash-lite,success
+What do customers like most?,Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.,gemini-3.5-flash-lite,failed
+Which aspects have the highest negative sentiment?,"Based on the provided structured summary, the aspects with the highest negative sentiment percentages are:
+
+1. **Customer Service**: 56.89% negative (1,759 negative mentions out of 3,092 total mentions)
+2. **Durability**: 38.12% negative (701 negative mentions out of 1,839 total mentions)
+3. **Price/Value**: 28.38% negative (2,631 negative mentions out of 9,270 total mentions)
+4. **Battery**: 28.08% negative (722 negative mentions out of 2,571 total mentions)
+
+---
+
+### Evidence
+* **Customer Service:** 1,759 negative mentions / 56.89% negative (3,092 total mentions)
+* **Durability:** 701 negative mentions / 38.12% negative (1,839 total mentions)
+* **Price/Value:** 2,631 negative mentions / 28.38% negative (9,270 total mentions)
+* **Battery:** 722 negative mentions / 28.08% negative (2,571 total mentions)
+
+### Caveats & Scope
+* These results are derived from a reproducible stratified demonstration sample of **50,000 training reviews** (using seed 42), not the entire dataset.
+* Aspect extraction is rule-based and restricted to a controlled vocabulary.
+* ""Uncertain"" sentiment does not represent a separately trained neutral class.
+* These conclusions apply strictly to the analyzed demonstration scope and do not represent facts about every Amazon review.",gemini-3.5-flash-lite,success
+How are customers feeling about the battery?,"Based on the supplied structured project results, here is how customers feel about the **Battery** aspect:
+
+### Findings
+* **Total Mentions:** 2,571
+* **Positive Sentiment:** 1,474 mentions (57.33%)
+* **Negative Sentiment:** 722 mentions (28.08%)
+* **Uncertain Sentiment:** 375 mentions (14.59% calculated from total)
+
+### Evidence & Context
+* The TF-IDF and Logistic Regression pipeline produced the sentiment results, while the rule-based aspect pipeline identified the aspect mentions.
+* ""Uncertain"" does not represent a separately trained neutral class.
+
+### Caveats
+* These findings are derived from a reproducible stratified reservoir demonstration sample of 50,000 training reviews (using seed 42) and do not represent every Amazon review. 
+* Aspect extraction is rule-based and limited to a controlled vocabulary, with no aspect-level ground truth or aspect-level accuracy available.",gemini-3.5-flash-lite,success
+How are customers feeling about the screen/display?,Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.,gemini-3.5-flash-lite,failed
+What are the main strengths of the products?,Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.,gemini-3.5-flash-lite,failed
+What are the main weaknesses of the products?,"Based on the supplied structured project results, the main product weaknesses can be identified by looking at the aspects with the highest negative sentiment percentages and mention counts within the analyzed demonstration sample.
+
+### Findings
+* **Customer Service:** This is the most prominent weakness, receiving the highest negative response by a significant margin with **56.89% negative** sentiment out of 3,092 mentions (and only 29.20% positive).
+* **Durability:** Shows high dissatisfaction, with **38.12% negative** sentiment and 1,005 positive mentions out of 1,839 total mentions.
+* **Price/Value:** Represents a notable volume of complaints, accumulating **2,631 negative mentions** (28.38% negative sentiment) out of 9,270 total mentions.
+* **Battery:** Also shows notable negative feedback, with **28.08% negative** sentiment out of 2,571 mentions.
+
+### Evidence
+* *Customer Service:* 3,092 mentions, 1,759 negative (56.89%), 903 positive (29.20%).
+* *Durability:* 1,839 mentions, 701 negative (38.12%), 1,005 positive (54.65%).
+* *Price/Value:* 9,270 mentions, 2,631 negative (28.38%), 5,485 positive (59.17%).
+* *Battery:* 2,571 mentions, 722 negative (28.08%), 1,474 positive (57.33%).
+
+### Caveats & Scope
+* These conclusions describe the analyzed demonstration scope (a reproducible stratified reservoir sample of **50,000 training reviews** using seed 42), not every Amazon review. 
+* Aspect extraction is rule-based and limited to a controlled vocabulary, and ""uncertain"" sentiment does not represent a separately trained neutral class.",gemini-3.5-flash-lite,success
+Give an overall summary of customer sentiment.,Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.,gemini-3.5-flash-lite,failed

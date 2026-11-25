@@ -1,0 +1,13 @@
+Metric,Review Character Count,Review Word Count
+count,100000.0,100000.0
+mean,475.86914,85.6588
+median,292.0,54.0
+minimum,0.0,0.0
+maximum,23430.0,4043.0
+std,671.0030840965256,116.44296995616577
+25th percentile,141.0,26.0
+50th percentile,292.0,54.0
+75th percentile,577.25,105.0
+90th percentile,961.0,173.0
+95th percentile,1451.0,257.0
+99th percentile,3242.0299999999843,563.0
