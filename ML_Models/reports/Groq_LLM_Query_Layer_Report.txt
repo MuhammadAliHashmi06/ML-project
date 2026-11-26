@@ -1,0 +1,69 @@
+GROQ LLM QUERY & REVIEW INTELLIGENCE LAYER REPORT
+
+1. Objective
+Add a natural-language query layer that interprets existing machine-learning
+sentiment and aspect-level results without replacing or retraining the ML model.
+
+2. Architecture
+Customer Review -> TF-IDF -> Logistic Regression -> Overall Sentiment +
+Confidence -> Aspect-Level Sentiment -> Structured Knowledge Summary ->
+Groq LLM -> Natural-Language Answer
+
+3. LLM role
+Groq is used only for interpretation, summarization, comparison, and
+human-readable explanation. Sentiment and confidence remain the outputs of
+the existing fitted TF-IDF and Logistic Regression pipeline.
+
+4. API
+API: Groq
+Selected model: openai/gpt-oss-20b
+Selection: Groq recommends openai/gpt-oss-20b as the replacement for
+llama-3.1-8b-instant, deprecated for developer/free usage on August 16, 2026.
+Integration: Set GROQ_API_KEY or replace PASTE_YOUR_GROQ_API_KEY_HERE in
+groq_llm.py. The key is read only at runtime and is never written to output.
+Real Groq API request tested: YES
+
+5. Data supplied to LLM
+- 50,000-review Stage 9 demonstration scope.
+- Canonical aspect mention counts.
+- Positive, negative, and uncertain counts and percentages per aspect.
+- Aspect mapping alias count and sample limitations.
+- Aggregate final-test model accuracy and F1 metrics.
+The entire dataset, test set, TF-IDF matrix, and model files are not sent.
+
+6. Example questions
+- What aspect needs the most improvement?
+- What do customers like most?
+- Which aspects have the highest negative sentiment?
+- Compare battery and screen/display sentiment.
+- Give me a concise summary of the major customer complaints.
+- What are the strongest positive areas?
+- Based on the analyzed reviews, what should a company improve first?
+- How reliable are these conclusions?
+Live answers are available only after a real API key is configured.
+
+7. Hallucination protection
+- The LLM receives only a compact structured JSON summary.
+- Its system prompt requires exact supplied evidence and unavailable-data
+  responses for missing facts.
+- It is instructed to separate findings, evidence, interpretation, and caveats.
+- Percentages and counts are derived from existing Stage 9 CSV files.
+
+8. Limitations
+- Results depend on the quality of the ML and aspect pipelines.
+- LLM interpretation does not create new sentiment ground truth.
+- Aspect analysis is based on a 50,000-review training demonstration sample.
+- No aspect-level ground truth or aspect-level accuracy is available.
+- API availability, cost, network, and rate limits apply.
+- Conclusions do not describe every Amazon review.
+
+9. Security
+- No API key is saved in reports, CSV files, logs, or JSON outputs.
+- The key should be supplied through the GROQ_API_KEY environment variable.
+- .env and .env.* are ignored by Git.
+
+10. Data-protection verification
+- The locked test set was not accessed by Stage 10.
+- The final model was not changed.
+- TF-IDF was not refitted.
+- Previous Stage 1-9 evaluation artifacts were not modified.

@@ -1,0 +1,21 @@
+Start time: 2026-11-24T12:33:09.927038
+End time: 2026-11-24T13:32:56.824950
+Dataset path: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\archive\Massive Amazon Reviews Collection (14M Lines) for NLP Projects.csv
+Chunk size: 100000
+Requested sample size: 100000
+Actual sample size: 100000
+Number of rows processed: 14248118
+Number of chunks processed: 143
+Random state: 42
+Output directory: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\EDA_Results
+Review text column: review_body
+Sentiment/label column: label
+Label mapping: 0 = Negative; 1 = Positive
+Observed label codes: [np.int64(0), np.int64(1)]
+Index column excluded from model features: Unnamed: 0
+Global duplicate rows beyond first: 1475007
+Missing review_body values: 336
+Blank/whitespace review_body values: 0
+Warnings: None
+Errors: None
+Completion status: COMPLETED

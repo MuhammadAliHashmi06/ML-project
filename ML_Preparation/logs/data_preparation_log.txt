@@ -1,0 +1,32 @@
+Start time: 2026-11-25T14:56:56.450646
+Dataset path: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\archive\Massive Amazon Reviews Collection (14M Lines) for NLP Projects.csv
+Chunk size: 100000
+Original CSV SHA-256 before: 416c2f1790bf1d36c195b69af410bbb5457bdc6f055a37e980e77f4af70a1ce5
+End time: 2026-11-25T15:36:05.801946
+Number of rows processed: 14248118
+Missing rows: 336
+Retained rows: 14247782
+Unique review texts: 12772775
+Repeated review texts: 446507
+Duplicate rows: 1475007
+Conflicting-label groups: 4680
+Rows in conflicting groups: 335862
+Train rows: 11387935
+Validation rows: 1432559
+Test rows: 1427288
+Train/validation overlap: 0
+Train/test overlap: 0
+Validation/test overlap: 0
+Original CSV SHA-256 after: 416c2f1790bf1d36c195b69af410bbb5457bdc6f055a37e980e77f4af70a1ce5
+Original CSV modified: NO
+Train output: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\train.parquet
+Validation output: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\validation.parquet
+Test output: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\test.parquet
+Split statistics: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\statistics\split_statistics.csv
+Leakage statistics: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\statistics\leakage_check.csv
+Duplicate statistics: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\statistics\duplicate_analysis.csv
+Conflict examples: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\statistics\conflicting_duplicate_reviews.csv
+Report: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\reports\Data_Preparation_Report.txt
+Warnings: None
+Errors: None
+Completion status: COMPLETED

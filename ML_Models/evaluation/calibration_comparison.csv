@@ -1,0 +1,3 @@
+Model,Brier_Score,Log_Loss
+Raw Logistic Regression,0.06353788822889328,0.21845844388008118
+Calibrated Logistic Regression,0.06291700154542923,0.21621765196323395

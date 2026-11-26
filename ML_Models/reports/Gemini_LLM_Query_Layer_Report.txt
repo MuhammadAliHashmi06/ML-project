@@ -1,0 +1,75 @@
+GEMINI LLM QUERY & REVIEW INTELLIGENCE LAYER REPORT
+
+1. Stage 10 purpose
+Provide a natural-language query layer over existing Stage 9 structured
+review intelligence without replacing or retraining the ML sentiment pipeline.
+
+2. Architecture
+Customer Review -> TF-IDF -> Logistic Regression -> Overall Sentiment +
+Confidence -> Aspect-Level Sentiment -> Structured Review Intelligence ->
+Gemini Query Layer -> Natural-Language Answer
+
+3. Gemini role
+Gemini is used only for interpretation, summarization, comparison, and
+human-readable explanation. Gemini does not perform sentiment classification
+or aspect analysis. The ML model remains responsible for those results.
+
+4. Gemini API configuration
+Gemini SDK: google-genai
+Gemini SDK version: 3.6.1
+Selected model: gemini-3.5-flash-lite
+GEMINI_API_KEY detected: True
+Real Gemini API request tested: YES
+
+5. Knowledge source
+Knowledge summary used: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\llm_knowledge_summary.json
+The compact summary contains Stage 9 aspect counts and percentages plus
+aggregate final-test model reliability information.
+The complete dataset, test set, TF-IDF matrix, and model files are not sent.
+
+6. Questions tested
+- What aspect needs the most improvement?
+- What do customers like most?
+- Which aspects have the highest negative sentiment?
+- How are customers feeling about the battery?
+- How are customers feeling about the screen/display?
+- What are the main strengths of the products?
+- What are the main weaknesses of the products?
+- Give an overall summary of customer sentiment.
+
+Questions successfully answered: 4
+Questions failed or unavailable: 4
+
+7. Brief query results
+- [success] What aspect needs the most improvement? -> Based on the supplied structured summary, **Customer Service** needs the most improvement. ### Findings * **Customer Service** has the highest negative sentiment percentage among all aspects at **56.89%** (1,759 negative mentions out of 3,092 total mentions). * It also has the lowest positive sentiment percentage at **29.20%** (903 positive mentions). ### Evidence * Total Mentions: 3,092 * Positive Mentions: 903 (29.20%) * Negative Mentions: 1,759 (56.89%) * Uncertain Mentions: 430 ### Caveat...
+- [failed] What do customers like most? -> Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+- [success] Which aspects have the highest negative sentiment? -> Based on the provided structured summary, the aspects with the highest negative sentiment percentages are: 1. **Customer Service**: 56.89% negative (1,759 negative mentions out of 3,092 total mentions) 2. **Durability**: 38.12% negative (701 negative mentions out of 1,839 total mentions) 3. **Price/Value**: 28.38% negative (2,631 negative mentions out of 9,270 total mentions) 4. **Battery**: 28.08% negative (722 negative mentions out of 2,571 total mentions) --- ### Evidence * **Customer Serv...
+- [success] How are customers feeling about the battery? -> Based on the supplied structured project results, here is how customers feel about the **Battery** aspect: ### Findings * **Total Mentions:** 2,571 * **Positive Sentiment:** 1,474 mentions (57.33%) * **Negative Sentiment:** 722 mentions (28.08%) * **Uncertain Sentiment:** 375 mentions (14.59% calculated from total) ### Evidence & Context * The TF-IDF and Logistic Regression pipeline produced the sentiment results, while the rule-based aspect pipeline identified the aspect mentions. * "Uncerta...
+- [failed] How are customers feeling about the screen/display? -> Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+- [failed] What are the main strengths of the products? -> Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+- [success] What are the main weaknesses of the products? -> Based on the supplied structured project results, the main product weaknesses can be identified by looking at the aspects with the highest negative sentiment percentages and mention counts within the analyzed demonstration sample. ### Findings * **Customer Service:** This is the most prominent weakness, receiving the highest negative response by a significant margin with **56.89% negative** sentiment out of 3,092 mentions (and only 29.20% positive). * **Durability:** Shows high dissatisfactio...
+- [failed] Give an overall summary of customer sentiment. -> Gemini API request failed (HTTP 503; ServerError): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
+
+8. Limitations
+- Results depend on the existing ML and rule-based aspect pipelines.
+- Gemini does not create new sentiment or aspect ground truth.
+- Aspect extraction is controlled by a fixed vocabulary.
+- Stage 9 aggregation is based on a 50,000-review training demonstration sample.
+- No aspect-level ground truth or aspect-level accuracy is available.
+- Gemini/API availability, cost, network, and rate limits apply.
+
+9. Hallucination and data protection
+- Gemini receives only a compact structured JSON knowledge summary.
+- Prompt instructions require supplied numerical evidence and unavailable-data
+  responses when evidence is missing.
+- Gemini must not claim to have analyzed the original dataset directly.
+- The API key is read only from GEMINI_API_KEY and is never written to reports
+  or result CSV files.
+- The real .env file is ignored by .gitignore.
+
+10. Completed ML stage protection
+- The original 14M-row dataset was not modified.
+- The locked test set was not modified or accessed unnecessarily.
+- The trained Logistic Regression model was not modified.
+- TF-IDF artifacts and Stage 8/9 artifacts were not modified.
+- No model training or tuning was rerun.

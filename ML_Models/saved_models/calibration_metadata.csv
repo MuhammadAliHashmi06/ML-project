@@ -1,0 +1,2 @@
+calibration_method,calibration_data_source,calibration_sample_size,random_seed,calibration_negative_rows,calibration_positive_rows,heldout_evaluation_size,Brier_score_before,Brier_score_after,Log_Loss_before,Log_Loss_after,improvement
+Platt sigmoid on logit of positive probability,validation.parquet,100000,42,30591,69409,300000,0.06353788822889328,0.06291700154542923,0.21845844388008118,0.21621765196323395,yes

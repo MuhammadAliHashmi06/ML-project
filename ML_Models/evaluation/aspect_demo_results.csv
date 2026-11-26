@@ -1,0 +1,19 @@
+review,overall_sentiment,overall_confidence,aspect,aspect_sentiment,aspect_confidence,positive_probability,negative_probability,context
+The battery is excellent.,Positive,0.99090060817254,Battery,Positive,0.99090060817254,0.99090060817254,0.009099391827460002,the battery is excellent
+The screen is terrible.,Negative,0.9997018299953228,Screen/Display,Negative,0.9997018299953228,0.00029817000467720085,0.9997018299953228,the screen is terrible
+"Fast performance and great camera, excellent build quality.",Positive,0.9998257817439493,Performance,Positive,0.998955115249477,0.998955115249477,0.0010448847505230008,fast performance and great camera
+"Fast performance and great camera, excellent build quality.",Positive,0.9998257817439493,Camera,Positive,0.998955115249477,0.998955115249477,0.0010448847505230008,fast performance and great camera
+"Fast performance and great camera, excellent build quality.",Positive,0.9998257817439493,Quality,Positive,0.9976966743012986,0.9976966743012986,0.0023033256987013973,excellent build quality
+The battery is excellent but the screen is terrible.,Negative,0.9770605911658068,Battery,Positive,0.99090060817254,0.99090060817254,0.009099391827460002,the battery is excellent
+The battery is excellent but the screen is terrible.,Negative,0.9770605911658068,Screen/Display,Negative,0.9997018299953228,0.00029817000467720085,0.9997018299953228,the screen is terrible
+"The camera is excellent, performance is fast, but the battery drains quickly.",Positive,0.874913859545054,Camera,Positive,0.9881420997116662,0.9881420997116662,0.011857900288333778,the camera is excellent
+"The camera is excellent, performance is fast, but the battery drains quickly.",Positive,0.874913859545054,Performance,Positive,0.9774451868071826,0.9774451868071826,0.02255481319281738,performance is fast
+"The camera is excellent, performance is fast, but the battery drains quickly.",Positive,0.874913859545054,Battery,Negative,0.7892002951682964,0.21079970483170368,0.7892002951682964,the battery drains quickly
+The battery lasts all day but the screen is terrible.,Negative,0.9859447410127008,Battery,Positive,0.928519463021545,0.928519463021545,0.07148053697845502,the battery lasts all day
+The battery lasts all day but the screen is terrible.,Negative,0.9859447410127008,Screen/Display,Negative,0.9997018299953228,0.00029817000467720085,0.9997018299953228,the screen is terrible
+I received the product yesterday.,Negative,0.6922044570439447,No recognized aspect,N/A,,,,
+It is okay.,Negative,0.9626257912490261,No recognized aspect,N/A,,,,
+"The phone arrived with a beautiful screen, but the battery is awful.",Negative,0.9823376359164097,Delivery/Shipping,Uncertain,0.584408776973935,0.584408776973935,0.415591223026065,the phone arrived with a beautiful screen
+"The phone arrived with a beautiful screen, but the battery is awful.",Negative,0.9823376359164097,Screen/Display,Uncertain,0.584408776973935,0.584408776973935,0.415591223026065,the phone arrived with a beautiful screen
+"The phone arrived with a beautiful screen, but the battery is awful.",Negative,0.9823376359164097,Battery,Negative,0.9985525039397531,0.0014474960602468081,0.9985525039397531,the battery is awful
+The sound is clear and the speaker is great.,Positive,0.9947249779585587,Audio/Sound,Positive,0.9947249779585587,0.9947249779585587,0.005275022041441257,the sound is clear and the speaker is great

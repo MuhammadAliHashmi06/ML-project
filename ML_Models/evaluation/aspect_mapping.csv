@@ -1,0 +1,102 @@
+canonical_aspect,alias,mapping_type
+Battery,battery life,Controlled hybrid vocabulary
+Battery,battery,Controlled hybrid vocabulary
+Battery,charge,Controlled hybrid vocabulary
+Battery,charging,Controlled hybrid vocabulary
+Battery,charger,Controlled hybrid vocabulary
+Battery,power reserve,Controlled hybrid vocabulary
+Screen/Display,screen,Controlled hybrid vocabulary
+Screen/Display,display,Controlled hybrid vocabulary
+Screen/Display,screen quality,Controlled hybrid vocabulary
+Screen/Display,touchscreen,Controlled hybrid vocabulary
+Screen/Display,resolution,Controlled hybrid vocabulary
+Screen/Display,bright screen,Controlled hybrid vocabulary
+Camera,camera,Controlled hybrid vocabulary
+Camera,photos,Controlled hybrid vocabulary
+Camera,photo quality,Controlled hybrid vocabulary
+Camera,picture,Controlled hybrid vocabulary
+Camera,pictures,Controlled hybrid vocabulary
+Camera,image quality,Controlled hybrid vocabulary
+Camera,video quality,Controlled hybrid vocabulary
+Audio/Sound,sound,Controlled hybrid vocabulary
+Audio/Sound,sound quality,Controlled hybrid vocabulary
+Audio/Sound,audio,Controlled hybrid vocabulary
+Audio/Sound,speaker,Controlled hybrid vocabulary
+Audio/Sound,speakers,Controlled hybrid vocabulary
+Audio/Sound,headphone,Controlled hybrid vocabulary
+Audio/Sound,microphone,Controlled hybrid vocabulary
+Performance,performance,Controlled hybrid vocabulary
+Performance,speed,Controlled hybrid vocabulary
+Performance,fast,Controlled hybrid vocabulary
+Performance,slow,Controlled hybrid vocabulary
+Performance,responsive,Controlled hybrid vocabulary
+Performance,smooth,Controlled hybrid vocabulary
+Performance,lag,Controlled hybrid vocabulary
+Performance,processor,Controlled hybrid vocabulary
+Quality,quality,Controlled hybrid vocabulary
+Quality,build quality,Controlled hybrid vocabulary
+Quality,construction,Controlled hybrid vocabulary
+Quality,material,Controlled hybrid vocabulary
+Quality,materials,Controlled hybrid vocabulary
+Price/Value,price,Controlled hybrid vocabulary
+Price/Value,cost,Controlled hybrid vocabulary
+Price/Value,value,Controlled hybrid vocabulary
+Price/Value,worth,Controlled hybrid vocabulary
+Price/Value,cheap,Controlled hybrid vocabulary
+Price/Value,expensive,Controlled hybrid vocabulary
+Price/Value,money,Controlled hybrid vocabulary
+Durability,durable,Controlled hybrid vocabulary
+Durability,durability,Controlled hybrid vocabulary
+Durability,broke,Controlled hybrid vocabulary
+Durability,broken,Controlled hybrid vocabulary
+Durability,sturdy,Controlled hybrid vocabulary
+Durability,long lasting,Controlled hybrid vocabulary
+Design,design,Controlled hybrid vocabulary
+Design,look,Controlled hybrid vocabulary
+Design,looks,Controlled hybrid vocabulary
+Design,appearance,Controlled hybrid vocabulary
+Design,style,Controlled hybrid vocabulary
+Design,color,Controlled hybrid vocabulary
+Size/Weight,size,Controlled hybrid vocabulary
+Size/Weight,small,Controlled hybrid vocabulary
+Size/Weight,large,Controlled hybrid vocabulary
+Size/Weight,weight,Controlled hybrid vocabulary
+Size/Weight,lightweight,Controlled hybrid vocabulary
+Size/Weight,bulky,Controlled hybrid vocabulary
+Size/Weight,portable,Controlled hybrid vocabulary
+Delivery/Shipping,delivery,Controlled hybrid vocabulary
+Delivery/Shipping,shipping,Controlled hybrid vocabulary
+Delivery/Shipping,shipping speed,Controlled hybrid vocabulary
+Delivery/Shipping,arrival,Controlled hybrid vocabulary
+Delivery/Shipping,arrived,Controlled hybrid vocabulary
+Delivery/Shipping,package arrived,Controlled hybrid vocabulary
+Packaging,packaging,Controlled hybrid vocabulary
+Packaging,package,Controlled hybrid vocabulary
+Packaging,box,Controlled hybrid vocabulary
+Packaging,sealed,Controlled hybrid vocabulary
+Ease of Use,easy to use,Controlled hybrid vocabulary
+Ease of Use,easy,Controlled hybrid vocabulary
+Ease of Use,simple,Controlled hybrid vocabulary
+Ease of Use,setup,Controlled hybrid vocabulary
+Ease of Use,installation,Controlled hybrid vocabulary
+Ease of Use,user friendly,Controlled hybrid vocabulary
+Ease of Use,instructions,Controlled hybrid vocabulary
+Customer Service,customer service,Controlled hybrid vocabulary
+Customer Service,support,Controlled hybrid vocabulary
+Customer Service,seller,Controlled hybrid vocabulary
+Customer Service,warranty,Controlled hybrid vocabulary
+Customer Service,return,Controlled hybrid vocabulary
+Customer Service,refund,Controlled hybrid vocabulary
+Storage/Memory,storage,Controlled hybrid vocabulary
+Storage/Memory,memory,Controlled hybrid vocabulary
+Storage/Memory,hard drive,Controlled hybrid vocabulary
+Storage/Memory,disk,Controlled hybrid vocabulary
+Storage/Memory,space,Controlled hybrid vocabulary
+Storage/Memory,capacity,Controlled hybrid vocabulary
+Connectivity,wifi,Controlled hybrid vocabulary
+Connectivity,wi-fi,Controlled hybrid vocabulary
+Connectivity,bluetooth,Controlled hybrid vocabulary
+Connectivity,connection,Controlled hybrid vocabulary
+Connectivity,connectivity,Controlled hybrid vocabulary
+Connectivity,usb,Controlled hybrid vocabulary
+Connectivity,network,Controlled hybrid vocabulary

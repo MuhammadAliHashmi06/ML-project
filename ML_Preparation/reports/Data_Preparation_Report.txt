@@ -1,0 +1,38 @@
+DATA PREPARATION REPORT
+=======================
+
+Dataset
+- Dataset: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\archive\Massive Amazon Reviews Collection (14M Lines) for NLP Projects.csv
+- Original dataset size: 14248118
+- Rows removed due to missing review text: 336
+- Rows retained: 14247782
+
+Duplicate Analysis
+- Unique review texts: 12772775
+- Repeated review texts: 446507
+- Duplicate rows beyond first: 1475007
+- Consistently labeled duplicate groups: 441827
+- Conflicting-label duplicate groups: 4680
+- Rows in conflicting duplicate groups: 335862
+- Duplicates were not deleted. Every exact SHA-256 review-text group was assigned to one split.
+- Conflicting groups remain in the data and are assigned wholly to one deterministic split.
+- Conflict resolution was not applied to labels; the original label values were preserved.
+
+Split
+- Train: 11387935 rows; 3492168 negative (30.6655%); 7895767 positive (69.3345%); 10214840 unique groups
+- Validation: 1432559 rows; 438237 negative (30.5912%); 994322 positive (69.4088%); 1278760 unique groups
+- Test: 1427288 rows; 438451 negative (30.7192%); 988837 positive (69.2808%); 1279175 unique groups
+
+Leakage Verification
+- Train/validation overlap: 0
+- Train/test overlap: 0
+- Validation/test overlap: 0
+
+Modeling Columns
+- Feature: review_body
+- Target: label
+- Excluded provenance column: Unnamed: 0
+
+Final Recommendation
+- The resulting split is safe for model training with respect to identical review text leakage.
+- The original CSV was not modified.

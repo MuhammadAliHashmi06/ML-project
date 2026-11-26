@@ -1,0 +1,4 @@
+model_name,training_data_size,feature_count,validation_accuracy,validation_f1,training_time,model_file
+Logistic Regression,1000000,100000,0.9071870687350398,0.8936888838070032,27.04592359997332,C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\saved_models\logistic_regression.pkl
+Linear SVM,1000000,100000,0.9039578823629603,0.8896240949300911,82.85464470006991,C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\saved_models\linear_svm.pkl
+Naive Bayes,1000000,100000,0.8879152621288198,0.8624096190643786,5.371325799962506,C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\saved_models\naive_bayes.pkl

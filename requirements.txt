@@ -1,0 +1,9 @@
+groq==1.7.0
+google-genai
+streamlit
+joblib
+scikit-learn
+pandas
+numpy
+matplotlib
+pyarrow
