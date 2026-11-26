@@ -1,0 +1,9 @@
+question,answer,model
+What aspect needs the most improvement?,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+What do customers like most?,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+Which aspects have the highest negative sentiment?,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+Compare battery and screen/display sentiment.,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+Give me a concise summary of the major customer complaints.,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+What are the strongest positive areas?,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+"Based on the analyzed reviews, what should a company improve first?",Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant
+How reliable are these conclusions?,Groq API key is missing. Please set GROQ_API_KEY or paste your key in the clearly marked GROQ_API_KEY configuration section.,llama-3.1-8b-instant

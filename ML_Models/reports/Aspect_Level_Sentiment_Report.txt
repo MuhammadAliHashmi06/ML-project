@@ -1,0 +1,76 @@
+ASPECT-LEVEL SENTIMENT ANALYSIS REPORT
+
+Objective
+Add a reusable analytical layer that identifies mentioned product aspects
+and assigns separate positive, negative, or uncertain sentiment.
+
+Data restrictions
+- The original Amazon CSV was not modified.
+- The locked test parquet was not accessed or used.
+- The existing final Logistic Regression model was not retrained or modified.
+- The existing TF-IDF vectorizer was not refitted or modified.
+- Development used the training split only; validation was used only for a
+  human-reviewable sample.
+
+Representative sample
+- Training reviews processed: 50,000
+- Validation reviews sampled: 200
+- Both samples were reproducible stratified reservoirs using seed 42.
+- The 50,000-review sample is a demonstration sample, not a full-dataset run.
+
+Aspect extraction
+- Hybrid method: controlled canonical aspect vocabulary plus training-sample
+  candidate discovery.
+- Aliases are explicitly mapped to canonical aspects; examples include
+  battery/battery life -> Battery and screen/display -> Screen/Display.
+- Extraction is rule-based and case-insensitive.
+- Every aspect is reported once per review in canonical form.
+- Controlled mapping entries: 101.
+
+Sentiment method
+- A 21-word local context window is extracted around each aspect mention.
+- The existing fitted TF-IDF vectorizer and Logistic Regression model score
+  the context. Stage 8 calibrated probabilities are used when available.
+- Confidence below 0.60 is treated as Uncertain.
+- A very short context without positive or negative cue words is also Uncertain.
+- This is not assumed to be full supervised aspect-level classification.
+
+Top aspects
+- Price/Value: 9270 mentions (Positive=5485, Negative=2631, Uncertain=1154)
+- Design: 6018 mentions (Positive=3984, Negative=1109, Uncertain=925)
+- Ease of Use: 5805 mentions (Positive=5018, Negative=386, Uncertain=401)
+- Size/Weight: 4326 mentions (Positive=2988, Negative=653, Uncertain=685)
+- Performance: 4186 mentions (Positive=3164, Negative=699, Uncertain=323)
+- Quality: 3586 mentions (Positive=2261, Negative=853, Uncertain=472)
+- Customer Service: 3092 mentions (Positive=903, Negative=1759, Uncertain=430)
+- Connectivity: 2897 mentions (Positive=1938, Negative=512, Uncertain=447)
+- Battery: 2571 mentions (Positive=1474, Negative=722, Uncertain=375)
+- Screen/Display: 2448 mentions (Positive=1477, Negative=580, Uncertain=391)
+
+Validation
+- Aspect validation sample contains one row per sampled validation review.
+- It includes extracted aspects, predicted sentiment, context, and blank
+  manual review columns.
+- No aspect-level ground truth exists in the dataset.
+- Therefore no aspect-level accuracy or F1 is claimed.
+- The sample is useful for qualitative review and method debugging.
+
+Limitations
+- Controlled aliases cannot cover every domain term or colloquial phrase.
+- Local contexts may include words belonging to a neighboring aspect.
+- Conjunction and clause boundaries are not parsed with a full dependency parser.
+- The context model can inherit overall-review bias.
+- Uncertain does not represent a neutral class trained by the dataset.
+- The aggregation is based on a 50,000-review training demonstration sample.
+
+Files
+- aspect_mapping.csv
+- aspect_discovered_candidates.csv
+- aspect_validation_sample.csv
+- aspect_demo_results.csv
+- aspect_frequency.csv
+- aspect_sentiment_summary.csv
+- top_aspects.png
+- aspect_sentiment_distribution.png
+- problematic_aspects.png
+- positive_aspects.png

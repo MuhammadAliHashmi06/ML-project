@@ -1,0 +1,2 @@
+ngram_range,min_df,max_df,max_features,sublinear_tf,learned_vocabulary_features,fit_samples,full_training_rows,train_subset_used
+"(1, 2)",5,0.95,100000,True,100000,1000000,11387935,True

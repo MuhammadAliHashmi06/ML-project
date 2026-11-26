@@ -1,0 +1,56 @@
+==================================================
+DATA QUALITY REPORT
+==================================================
+Dataset: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\archive\Massive Amazon Reviews Collection (14M Lines) for NLP Projects.csv
+Total Reviews: 14248118
+Total Columns: 3
+
+Schema:
+- Unnamed: 0: int64
+- review_body: str
+- label: int64
+
+Missing Values:
+- Unnamed: 0: 0 (0.0%)
+- review_body: 336 (0.0024%)
+- label: 0 (0.0%)
+
+Blank/whitespace review_body values (excluding missing): 0
+Missing or blank review_body values: 336
+Observed label codes: [np.int64(0), np.int64(1)]
+Label mapping: 0 = Negative; 1 = Positive
+Duplicate Records (chunk-local): 0
+Duplicate Review Text (chunk-local): 545667
+Globally duplicated review-text rows beyond first: 1475007
+Globally duplicated unique review texts: 446507
+Global review-text duplicates use SHA-256 hashes of exact UTF-8 text; missing values excluded.
+
+Positive Reviews: 9879201
+Negative Reviews: 4368917
+Positive %: 69.3369
+Negative %: 30.6631
+
+Average Review Words: 85.66
+Median Review Words: 54.0
+Review Character 99th percentile: 3242.03
+Majority sentiment class: Positive
+Minority sentiment class: Negative
+Class imbalance ratio: 2.2612
+
+Possible Data Quality Issues:
+- 2 empty reviews in the 100k sample
+- 2750 very short reviews in the sample
+- 996 reviews above the 99th-percentile word count
+- The source index column (Unnamed: 0) is retained in raw sample exports for provenance only; exclude it from model features.
+
+Possible Leakage:
+- sentiment/label: use only as the target variable.
+- Any derived sentiment column must not be used as an input feature.
+- Row index and duplicate metadata must not be model features.
+
+ML Recommendations:
+- Use stratified train/test splitting.
+- Use review_body as the only text feature and label as the existing binary target.
+- Evaluate accuracy, macro-F1, weighted-F1, precision, recall, and PR-AUC.
+- Consider class weights if the binary classes are materially imbalanced.
+- Remove only true data-quality artifacts after defining a documented preprocessing policy.

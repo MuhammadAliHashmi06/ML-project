@@ -1,0 +1,163 @@
+{
+  "analysis_scope": {
+    "stage_9_training_reviews_processed": 50000,
+    "stage_9_sample_description": "Reproducible stratified reservoir demonstration sample from the training split using seed 42",
+    "stage_9_not_full_dataset": true,
+    "test_set_used_by_this_stage": false
+  },
+  "aspects": {
+    "Price/Value": {
+      "mentions": 9270,
+      "positive": 5485,
+      "negative": 2631,
+      "uncertain": 1154,
+      "positive_percentage": 59.17,
+      "negative_percentage": 28.38
+    },
+    "Design": {
+      "mentions": 6018,
+      "positive": 3984,
+      "negative": 1109,
+      "uncertain": 925,
+      "positive_percentage": 66.2,
+      "negative_percentage": 18.43
+    },
+    "Ease of Use": {
+      "mentions": 5805,
+      "positive": 5018,
+      "negative": 386,
+      "uncertain": 401,
+      "positive_percentage": 86.44,
+      "negative_percentage": 6.65
+    },
+    "Size/Weight": {
+      "mentions": 4326,
+      "positive": 2988,
+      "negative": 653,
+      "uncertain": 685,
+      "positive_percentage": 69.07,
+      "negative_percentage": 15.09
+    },
+    "Performance": {
+      "mentions": 4186,
+      "positive": 3164,
+      "negative": 699,
+      "uncertain": 323,
+      "positive_percentage": 75.59,
+      "negative_percentage": 16.7
+    },
+    "Quality": {
+      "mentions": 3586,
+      "positive": 2261,
+      "negative": 853,
+      "uncertain": 472,
+      "positive_percentage": 63.05,
+      "negative_percentage": 23.79
+    },
+    "Customer Service": {
+      "mentions": 3092,
+      "positive": 903,
+      "negative": 1759,
+      "uncertain": 430,
+      "positive_percentage": 29.2,
+      "negative_percentage": 56.89
+    },
+    "Connectivity": {
+      "mentions": 2897,
+      "positive": 1938,
+      "negative": 512,
+      "uncertain": 447,
+      "positive_percentage": 66.9,
+      "negative_percentage": 17.67
+    },
+    "Battery": {
+      "mentions": 2571,
+      "positive": 1474,
+      "negative": 722,
+      "uncertain": 375,
+      "positive_percentage": 57.33,
+      "negative_percentage": 28.08
+    },
+    "Screen/Display": {
+      "mentions": 2448,
+      "positive": 1477,
+      "negative": 580,
+      "uncertain": 391,
+      "positive_percentage": 60.33,
+      "negative_percentage": 23.69
+    },
+    "Storage/Memory": {
+      "mentions": 2398,
+      "positive": 1859,
+      "negative": 280,
+      "uncertain": 259,
+      "positive_percentage": 77.52,
+      "negative_percentage": 11.68
+    },
+    "Camera": {
+      "mentions": 2283,
+      "positive": 1451,
+      "negative": 496,
+      "uncertain": 336,
+      "positive_percentage": 63.56,
+      "negative_percentage": 21.73
+    },
+    "Audio/Sound": {
+      "mentions": 2128,
+      "positive": 1291,
+      "negative": 508,
+      "uncertain": 329,
+      "positive_percentage": 60.67,
+      "negative_percentage": 23.87
+    },
+    "Delivery/Shipping": {
+      "mentions": 1955,
+      "positive": 1351,
+      "negative": 308,
+      "uncertain": 296,
+      "positive_percentage": 69.1,
+      "negative_percentage": 15.75
+    },
+    "Durability": {
+      "mentions": 1839,
+      "positive": 1005,
+      "negative": 701,
+      "uncertain": 133,
+      "positive_percentage": 54.65,
+      "negative_percentage": 38.12
+    },
+    "Packaging": {
+      "mentions": 1630,
+      "positive": 914,
+      "negative": 430,
+      "uncertain": 286,
+      "positive_percentage": 56.07,
+      "negative_percentage": 26.38
+    }
+  },
+  "aspect_frequency_source": "C:\\Users\\Muhammad Ali Hashmi\\Desktop\\nEW ml PROject\\ML_Models\\evaluation\\aspect_frequency.csv",
+  "aspect_mapping_alias_count": 101,
+  "demo_review_rows_available": 18,
+  "final_test_model_reliability": {
+    "model": "Logistic Regression",
+    "test_rows": 1427288,
+    "accuracy": 0.916450639254306,
+    "macro_f1": 0.8999261562758201,
+    "weighted_f1": 0.9156073815679355
+  },
+  "limitations": [
+    "Aspect extraction is rule-based and limited to the controlled vocabulary.",
+    "Aspect aggregation is based on a 50,000-review training demonstration sample.",
+    "No aspect-level ground truth or aspect-level accuracy is available.",
+    "Uncertain does not represent a separately trained neutral class.",
+    "Conclusions should not be interpreted as facts about every Amazon review."
+  ],
+  "sources": [
+    "aspect_frequency.csv",
+    "aspect_sentiment_summary.csv",
+    "aspect_mapping.csv",
+    "aspect_demo_results.csv",
+    "Aspect_Level_Sentiment_Report.txt",
+    "final_test_results.csv"
+  ]
+}

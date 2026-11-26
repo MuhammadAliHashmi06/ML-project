@@ -1,0 +1,2 @@
+model_name,C,class_weight,tfidf_feature_count,training_rows,validation_rows,validation_accuracy,validation_macro_f1,validation_weighted_f1,training_time_seconds,random_seed,training_negative_rows,training_positive_rows,full_training_negative_rows,full_training_positive_rows,tfidf_configuration
+Logistic Regression,1.0,None (unweighted),100000,1000000,1432559,0.9162659269181932,0.8994230202451035,0.915399698125655,14.63853860006202,42,306655,693345,3492168,7895767,"analyzer=word; ngram_range=(1, 2); min_df=5; max_df=0.95; max_features=100000; sublinear_tf=True; dtype=float32"

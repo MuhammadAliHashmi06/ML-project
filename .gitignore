@@ -1,0 +1,10 @@
+.env
+.env.local
+.env.*.local
+*.py[cod]
+__pycache__/
+.venv/
+
+# Keep the original dataset and generated split files out of Git.
+/archive/
+/ML_Preparation/*.parquet

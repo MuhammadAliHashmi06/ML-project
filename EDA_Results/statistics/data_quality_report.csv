@@ -1,0 +1,18 @@
+Metric,Value
+Dataset,C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\archive\Massive Amazon Reviews Collection (14M Lines) for NLP Projects.csv
+Total Reviews,14248118
+Total Columns,3
+Positive Reviews,9879201
+Negative Reviews,4368917
+Positive %,69.3369
+Negative %,30.6631
+Observed Label Codes,"[np.int64(0), np.int64(1)]"
+Missing review_body,336
+Blank/whitespace review_body,0
+Globally duplicated review-text rows beyond first,1475007
+Average Review Words,85.66
+Median Review Words,54.0
+Majority Class,Positive
+Minority Class,Negative
+Imbalance Ratio,2.2612
+Duplicate Records (chunk-local),0

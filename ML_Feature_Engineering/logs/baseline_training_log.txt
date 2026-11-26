@@ -1,0 +1,23 @@
+Start time: 2026-11-25T16:16:58.335172
+Available RAM at process start: 7.41 GB
+Training split: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\train.parquet
+Validation split: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\validation.parquet
+Test split not read: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Preparation\test.parquet
+Full training rows available: 11,387,935
+Training subset rows used: 1000000
+Training subset negative rows: 306655
+Training subset positive rows: 693345
+Subset sampling: reservoir sampling by label, 306,655 negative / 693,345 positive
+TF-IDF fit time: 226.11 seconds
+TF-IDF features: 100000
+X_train shape: (1000000, 100000)
+X_train non-zero elements: 101840494
+X_train approximate sparse bytes: 818723956
+RSS after TF-IDF fit/train transform: 1.30 GB
+End time: 2026-11-25T16:37:37.449835
+Vectorizer path: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Feature_Engineering\models\tfidf_vectorizer.pkl
+Comparison path: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\validation_model_comparison.csv
+Report path: C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\reports\Baseline_Model_Report.txt
+Test set read: NO
+Original CSV modified: NO
+Completion status: COMPLETED

@@ -1,0 +1,123 @@
+FINAL TEST EVALUATION REPORT
+============================
+
+Evaluation protocol
+- The test set was used ONLY for final evaluation after model selection.
+- The selected saved Logistic Regression and fitted TF-IDF vectorizer were loaded unchanged.
+- No model, vectorizer, or preprocessing vocabulary was fitted on test data.
+- No test results were used to tune or select a model.
+- Test data was read in chunks; TF-IDF matrices remained sparse and were discarded after each prediction batch.
+- Test rows in Parquet: 1,427,288. Rows processed: 1,427,288. Predictions: 1,427,288. Actual labels: 1,427,288. Missing predictions: 0.
+- Batch size: 50,000; number of batches: 29.
+- Test processing elapsed: 184.3 seconds.
+
+1. Model used
+- Logistic Regression (C=1.0, class_weight=None, solver=lbfgs, max_iter=300).
+
+2. TF-IDF configuration
+- analyzer=word; ngram_range=(1, 2); min_df=5; max_df=0.95; max_features=100000; sublinear_tf=True; dtype=float32
+- Loaded feature count: 100,000.
+- Existing fitted vectorizer was used only with transform(); it was not refitted.
+
+3. Training data size
+- 1,000,000 stratified training reviews (306,655 negative; 693,345 positive).
+
+4. Validation data size
+- 1,432,559 validation reviews.
+
+5. Test data size
+- 1,427,288 reviews.
+
+6. Validation performance
+- Accuracy: 0.916266
+- Macro Precision: 0.908355
+- Macro Recall: 0.891791
+- Macro F1: 0.899423
+- Weighted F1: 0.915400
+
+7. Final test performance
+- Accuracy: 0.916451
+- Precision (positive class): 0.926924
+- Recall (positive class): 0.954668
+- F1-score (positive class): 0.940591
+- Macro Precision: 0.908643
+- Macro Recall: 0.892464
+- Macro F1: 0.899926
+- Weighted Precision: 0.915692
+- Weighted Recall: 0.916451
+- Weighted F1: 0.915607
+
+8. Confusion matrix (rows=actual, columns=predicted; Negative, Positive)
+                 Negative       Positive
+Actual Negative  364,028       74,423
+Actual Positive  44,826       944,011
+
+9. Class-wise performance
+              precision    recall  f1-score   support
+
+    Negative     0.8904    0.8303    0.8593    438451
+    Positive     0.9269    0.9547    0.9406    988837
+
+    accuracy                         0.9165   1427288
+   macro avg     0.9086    0.8925    0.8999   1427288
+weighted avg     0.9157    0.9165    0.9156   1427288
+
+Actual class distribution:
+- Negative: 438,451 (30.72%)
+- Positive: 988,837 (69.28%)
+Predicted class distribution:
+- Negative: 408,854 (28.65%)
+- Positive: 1,018,434 (71.35%)
+
+10. Confidence analysis
+- Mean maximum class probability: 0.898709
+- Median maximum class probability: 0.959397
+- Minimum: 0.500001
+- Maximum: 1.000000
+- Confidence is the maximum of the two predicted class probabilities; it is not a calibrated probability of correctness.
+- 0.50-0.59: 75,098 (5.26%)
+- 0.60-0.69: 84,629 (5.93%)
+- 0.70-0.79: 112,513 (7.88%)
+- 0.80-0.89: 190,631 (13.36%)
+- 0.90-0.99: 964,415 (67.57%)
+- 1.00: 2 (0.00%)
+
+11. Misclassification analysis
+- Total errors: 119,249.
+- Reproducible random sample saved: 500 (maximum 500; seed 42).
+- Lowest-confidence observations saved: 100.
+- The error sample is a uniform reservoir sample among all misclassified test rows; the low-confidence file contains the 100 lowest-confidence rows overall.
+
+12. Validation vs test comparison
+         Metric Validation     Test Difference
+       Accuracy   0.916266 0.916451  +0.000185
+Macro Precision   0.908355 0.908643  +0.000288
+   Macro Recall   0.891791 0.892464  +0.000672
+       Macro F1   0.899423 0.899926  +0.000503
+    Weighted F1   0.915400 0.915607  +0.000208
+- Interpretation: Validation and test differences are small (at most 1 percentage point for accuracy and Macro F1). This is evidence of similar held-out performance and no large observed performance drop; these metrics alone do not prove or rule out overfitting.
+
+Limitations
+- The model was trained on a 1,000,000-row stratified subset of the training split rather than all training rows.
+- This evaluation measures performance on this held-out test split and may not represent other review sources or future data.
+- Confidence scores were not assessed for calibration; high confidence should not be interpreted as guaranteed correctness.
+- Error analysis includes a bounded random sample and the lowest-confidence reviews, not every error.
+
+Output files
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\final_test_results.csv
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\final_test_confusion_matrix.csv
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\final_test_confusion_matrix.png
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\misclassified_reviews_sample.csv
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\confidence_distribution.csv
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\confidence_distribution.png
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\low_confidence_reviews.csv
+- C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject\ML_Models\evaluation\validation_vs_test.csv
+
+Integrity checks
+- Test rows processed = predictions generated = actual labels = 1,427,288.
+- Missing predictions = 0; no test rows were silently dropped.
+- Model and vectorizer fit methods were never called.
+- The original dataset and test Parquet were read-only inputs.
+- Model was not changed after test results were obtained.
+- Evaluation started: 2026-11-25T21:44:46.921580
+- Report generated: 2026-11-25T21:47:51.922236

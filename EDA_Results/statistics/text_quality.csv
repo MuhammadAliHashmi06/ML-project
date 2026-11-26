@@ -1,0 +1,12 @@
+Check,Count,Percentage
+Missing or empty reviews,2,0.002
+Very short reviews (<3 words),2750,2.75
+Very long reviews (>99th percentile),996,0.996
+Numeric-only reviews,1,0.001
+Reviews containing URLs,168,0.168
+Reviews containing emojis,46,0.046
+Reviews containing special characters,15317,15.317
+Repeated punctuation,13885,13.885
+Excessive uppercase,754,0.754
+HTML-like content,7709,7.709
+Unusual symbols,11551,11.551
