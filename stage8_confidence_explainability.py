@@ -16,7 +16,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import brier_score_loss, log_loss
 
 
-PROJECT_DIR = r"C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject"
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 VALIDATION_PATH = os.path.join(PROJECT_DIR, "ML_Preparation", "validation.parquet")
 MODEL_PATH = os.path.join(
     PROJECT_DIR, "ML_Models", "saved_models", "best_logistic_regression.pkl"

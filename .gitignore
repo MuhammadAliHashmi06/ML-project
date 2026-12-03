@@ -4,6 +4,10 @@
 *.py[cod]
 __pycache__/
 .venv/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
 
 # Keep the original dataset and generated split files out of Git.
 /archive/

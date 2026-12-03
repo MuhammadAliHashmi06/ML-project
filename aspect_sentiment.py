@@ -6,7 +6,7 @@ import numpy as np
 import os
 
 
-PROJECT_DIR = r"C:\Users\Muhammad Ali Hashmi\Desktop\nEW ml PROject"
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(
     PROJECT_DIR, "ML_Models", "saved_models", "best_logistic_regression.pkl"
 )

@@ -1,6 +1,8 @@
 groq==1.7.0
 google-genai
 streamlit
+fastapi
+uvicorn
 joblib
 scikit-learn
 pandas
